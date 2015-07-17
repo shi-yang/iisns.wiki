@@ -1,5 +1,4 @@
-Yii2 Core framework code style
-==============================
+> 代码规范是基于 yii2 核心代码规范。
 
 The following code style is used for Yii 2.x core and official extensions development. If you want to pull-request code
 into the core, consider using it. We aren't forcing you to use this code style for your application. Feel free to choose
