@@ -18,7 +18,10 @@
 
 配置好后，backend\web\为后台根目录，frontend\web\为前台根目录
 
-用浏览器访问 backend\web\index.php 可配置站点信息
+此时默认的超级管理员用户名：__admin__ 密码：__123456__  *为安全起见，登录后需立即更改默认密码*
+
+
+用浏览器访问 backend\web\index.php 登陆后可配置站点信息
 
 ###方法二：
 用浏览器访问 install ，按照提示进行安装。
